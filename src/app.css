@@ -1,0 +1,75 @@
+
+.app-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background-color: #f5f6fa;
+  }
+  
+  .checker-card {
+    width: 100%;
+    max-width: 420px;
+    padding: 30px 35px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.08);
+  }
+  
+  .checker-card h1 {
+    text-align: center;
+    font-size: 22px;
+    color: #222;
+    margin-bottom: 20px;
+  }
+  
+  .checker-card form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  
+  .checker-card input {
+    width: 100%;
+    padding: 9px;
+    border: 1px solid #cccccc;
+    border-radius: 7px;
+    font-size: 14px;
+    outline: none;
+  }
+  
+  .checker-card input:focus {
+    border-color: #2563eb;
+  }
+  
+  .checker-card button {
+    width: 100%;
+    padding: 9px;
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+  }
+  
+  .checker-card button:hover {
+    background-color: #1d4ed8;
+  }
+  
+  .result {
+    text-align: center;
+    color: blue;
+    font-size: 14px;
+    font-weight: bold;
+    margin-top: 20px;
+  }
+  
+  @media (max-width: 480px) {
+    .checker-card {
+      padding: 25px 20px;
+    }
+  }
+  

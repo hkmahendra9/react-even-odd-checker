@@ -1,0 +1,6 @@
+{
+    "Test Case 1: Even/Odd Checker App - should render input and button in UI": "TEST_STATUS_SUCCESS",
+    "Test Case 2: Even/Odd Checker App - should show success message for even number": "TEST_STATUS_SUCCESS",
+    "Test Case 3: Even/Odd Checker App - should show error message for odd number": "TEST_STATUS_SUCCESS",
+    "Test Case 4: Even/Odd Checker App - should show error for NaN (not a number)": "TEST_STATUS_SUCCESS"
+}

@@ -1,6 +1,6 @@
 describe("Even/Odd Checker App", () => {
   beforeEach(() => {
-    cy.visit("http://localhost:5173"); // change to your app URL
+    cy.visit("http://13.232.216.105:8081/"); // change to your app URL
   });
 
   it("should render input and button in UI", () => {
